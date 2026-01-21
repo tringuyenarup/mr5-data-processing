@@ -1,0 +1,16 @@
+[project]
+name = "mr5"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "calplot>=0.1.7.5",
+    "fastparquet>=2025.12.0",
+    "jupyter>=1.1.1",
+    "notebook>=7.5.2",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
+    "polars>=1.37.1",
+    "pyarrow>=23.0.0",
+]
